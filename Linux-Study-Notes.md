@@ -19,3 +19,10 @@
 zj@zj-ubuntu:~$ echo $PATH
 /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games
 ```
+
+```
+zj@zj-ubuntu:~$ type ls
+ls is aliased to `ls --color=auto'
+zj@zj-ubuntu:~$ type echo
+echo is a shell builtin
+```
