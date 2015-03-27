@@ -14,3 +14,8 @@
 - Ctrl+k 删除至行尾
 - Ctrl+l 清屏
 - Ctrl+c 取消
+
+···
+zj@zj-ubuntu:~$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games
+···
