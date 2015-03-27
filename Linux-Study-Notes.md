@@ -40,3 +40,10 @@ history
 调用上一条命令的最后一个参数：
 - Esc .
 - !$
+
+```
+zj@zj-ubuntu:/etc$ echo $HISTCONTROL
+ignoreboth 两者皆不记录
+ignorespace 不记录以空白开头的命令
+ignoredups 不记路重复命令
+```
