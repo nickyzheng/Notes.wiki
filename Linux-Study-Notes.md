@@ -26,3 +26,8 @@ ls is aliased to `ls --color=auto'
 zj@zj-ubuntu:~$ type echo
 echo is a shell builtin
 ```
+
+```
+zj@zj-ubuntu:~$ echo $HISTSIZE $HISTFILE $HISTFILESIZE
+1000 /home/zj/.bash_history 2000
+```
