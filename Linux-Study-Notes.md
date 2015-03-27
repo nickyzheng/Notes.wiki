@@ -31,3 +31,12 @@ echo is a shell builtin
 zj@zj-ubuntu:~$ echo $HISTSIZE $HISTFILE $HISTFILESIZE
 1000 /home/zj/.bash_history 2000
 ```
+history
+!n 执行改命令
+!! 执行上一条命令
+!-n 执行倒数第 n 条
+!echo 最近一次以 echo 开头的命令
+
+调用上一条命令的最后一个参数：
+- Esc .
+- !$
