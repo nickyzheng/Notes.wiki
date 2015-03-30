@@ -74,3 +74,4 @@ zj@zj-ubuntu:~$ echo $AGE
 00010
 ```
 导出为环境变量
+export
