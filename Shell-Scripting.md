@@ -66,4 +66,11 @@ zj@zj-ubuntu:~$ AGE="${AGE}000"
 zj@zj-ubuntu:~$ echo $AGE
 30000
 ```
+```
+zj@zj-ubuntu:~$ echo $AGE
+10
+zj@zj-ubuntu:~$ AGE=000$AGE
+zj@zj-ubuntu:~$ echo $AGE
+00010
+```
 导出为环境变量
