@@ -58,4 +58,12 @@ declare -x VARNAME=value
 在变量前加字符串
 - export PATH=/usr/local/apache/bin:$PATH
 
+```
+zj@zj-ubuntu:~$ AGE=30
+zj@zj-ubuntu:~$ echo $AGE
+30
+zj@zj-ubuntu:~$ AGE="${AGE}000"
+zj@zj-ubuntu:~$ echo $AGE
+30000
+```
 导出为环境变量
