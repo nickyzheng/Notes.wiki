@@ -19,6 +19,8 @@ $age
 declare AGE:
 - -i: 声明为整形
 - -a: 声明为数组
+- -r：声明变量为只读
+- -x: 声明环境变量
 
 NAME="Tom Obama"
 NAME="$AGE"
@@ -28,3 +30,24 @@ NAME="$AGE"
 
 撤销变量值：
 - unset VARNAME
+
+```
+zj@zj-ubuntu:~$ AGE=${A:-40}
+zj@zj-ubuntu:~$ echo $AGE
+40
+zj@zj-ubuntu:~$ A=10
+zj@zj-ubuntu:~$ AGE=${A-40}
+zj@zj-ubuntu:~$ echo $AGE
+10
+```
+
+环境变量：
+作用范围是当前 shell 及其子 shell
+export VARNAME
+export VARNAME=value
+declare -x VARNAME=value
+
+查看所有环境变量：
+- env
+- printenv
+- export
