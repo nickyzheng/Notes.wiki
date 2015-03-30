@@ -51,3 +51,11 @@ declare -x VARNAME=value
 - env
 - printenv
 - export
+
+在变量后附加字符串
+- export AGE="${AGE}000"
+
+在变量前加字符串
+- export PATH=/usr/local/apache/bin:$PATH
+
+导出为环境变量
